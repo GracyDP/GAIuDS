@@ -30,6 +30,7 @@ GAIuDS is an educational prototype developed for academic purposes. It is not in
 
 Author
 [Grazia Di Pietro] (https://github.com/GracyDP)
+[Gennaro Mancuso] (https://github.com/M4ncuu)
 
 Developed as part of the Robot Programming university course.
 GAIuDS — Smarter Access. Safer Spaces.
