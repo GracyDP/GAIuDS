@@ -28,8 +28,8 @@ ROS2 coordinates commutation between these components
 # Disclaimer
 GAIuDS is an educational prototype developed for academic purposes. It is not intended to replace certified residential security systems or commercial access control solutions.
 
-Author
-[Grazia Di Pietro] (https://github.com/GracyDP)
+Author </br>
+[Grazia Di Pietro] (https://github.com/GracyDP) </br>
 [Gennaro Mancuso] (https://github.com/M4ncuu)
 
 Developed as part of the Robot Programming university course.
